@@ -10,17 +10,17 @@ Places
 <table>
 <tr>
   <td>
-<img src="./000.images/IMG_7532-compressed.jpeg" alt="image"/>
+<img src="./000.images/IMG_7352-compressed.jpeg" alt="image"/>
 </td><td>
-<img src="./000.images/IMG_7534-compressed.jpeg" alt="image"/>
+<img src="./000.images/IMG_7354-compressed.jpeg" alt="image"/>
 </td><td>
-<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="./000.images/IMG_7355-compressed.jpeg" alt="image"/>
 </td><td>
-<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="./000.images/IMG_7356-compressed.jpeg" alt="image"/>
 </td><td>
-<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="./000.images/IMG_7357-compressed.jpeg" alt="image"/>
 </td><td>
-<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="./000.images/IMG_7358-compressed.jpeg" alt="image"/>
 </td>
   </tr><tr>
 <td>
