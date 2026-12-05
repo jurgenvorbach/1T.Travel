@@ -24,7 +24,7 @@ Places
 </td>
   </tr><tr>
 <td>
-<img src=" /000.images/IMG_7359-compressed.jpeg" alt="image"/>
+<img src="./000.images/IMG_7359-compressed.jpeg" alt="image"/>
 </td><td>
 <img src="./000.images/IMG_7360-compressed.jpeg" alt="image"/>
 </td><td>
