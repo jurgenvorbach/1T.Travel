@@ -65,7 +65,7 @@ Places
 </td><td>
 <img src="./000.images/IMG_7377-compressed.jpeg" alt="image"/>
 </td>
-</tr><tr>
+  </tr><tr>
 <td>
 <img src="./000.images/IMG_7378-compressed.jpeg" alt="image"/>
 </td><td>
@@ -79,8 +79,7 @@ Places
 </td><td>
 <img src="./000.images/IMG_7389-compressed.jpeg" alt="image"/>
 </td>
-
-</tr><tr>
+  </tr><tr>
 <td>
 <img src="./000.images/IMG_7390-compressed.jpeg" alt="image"/>
 </td><td>
@@ -94,8 +93,7 @@ Places
 </td><td>
 <img src="./000.images/IMG_7395-compressed.jpeg" alt="image"/>
 </td>
-
-</tr><tr>
+  </tr><tr>
 <td>
 <img src="./000.images/IMG_7396-compressed.jpeg" alt="image"/>
 </td><td>
@@ -108,11 +106,24 @@ Places
 <img src="./000.images/IMG_xxxx-compressed.jpeg" alt="image"/>
 </td><td>
 <img src="./000.images/IMG_xxxx-compressed.jpeg" alt="image"/>
-</td>
-
- 
- ＜/tr>
+</td> 
+ </tr>
 </table>
+
+ * Nov Oct Sep Aug Jul Jun Mai Apr Mar Feb Jan
+   
+# 2025
+
+# 2024
+
+# 2023
+
+# 2022
+
+# 2021
+
+# 2020, and before
+
 
 
 <hr/>
