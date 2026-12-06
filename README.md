@@ -7,6 +7,29 @@ Places
 * Dez
   * noël st tropez
   * e.g. fork : react-image-gallery…
+ 
+<table>
+<tr>
+   <td>
+<img src="./000.images/IMG_7352-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="./000.images/IMG_7354-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="./000.images/IMG_7355-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="./000.images/IMG_7356-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="./000.images/IMG_7357-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="./000.images/IMG_7358-compressed.jpeg" alt="image"/>
+    </td>
+</tr><tr>
+    <td>
+<img src="./000.images/IMG_7358-compressed.jpeg" alt="image"/>
+    </td>
+</tr>
+</table>
+  
 
 <table>
 <tr>
