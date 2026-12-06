@@ -18,13 +18,17 @@ Places
 </tr><tr>
 <td>
 <img src="./000.images/IMG_7603-compressed.jpeg" alt="image"/>
+ <small>„vibrant“</small>
 </td><td>
 <img src="./000.images/IMG_7604-compressed.jpeg" alt="image"/>
+ <small>„warm“</small>
 </td><td>
 <img src="./000.images/IMG_7605-compressed.jpeg" alt="image"/>
+<small>„cool“</small>
 </td><td>
 <img src="./000.images/IMG_7606-compressed.jpeg" alt="image"/>
-    </td></tr>
+<small>„rich contrast“</small>
+</td></tr>
  <tr><td colspan=2> 
 <img src="./000.images/IMG_7601-compressed.jpeg" alt="image"/>
     </td><td colspan=2> 
