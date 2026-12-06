@@ -10,10 +10,10 @@ Places
  
 <table>
 <tr>
-   <td>
-<img src="./000.images/IMG_7352-compressed.jpeg" alt="image"/>
-</td><td>
-<img src="./000.images/IMG_7354-compressed.jpeg" alt="image"/>
+   <td colspan=2>
+<img src="./000.images/IMG_7574-compressed.jpeg" alt="image"/>
+</td><td colspan=2>
+<img src="./000.images/IMG_7597-compressed.jpeg" alt="image"/>
 </td>
 </tr><tr>
 <td>
@@ -24,10 +24,10 @@ Places
 <img src="./000.images/IMG_7605-compressed.jpeg" alt="image"/>
 </td><td>
 <img src="./000.images/IMG_7606-compressed.jpeg" alt="image"/>
-    </td><tr><td>
-<img src="./000.images/IMG_7597-compressed.jpeg" alt="image"/>
-    </td></tr><tr>
-    <td>
+    </td></tr>
+ <tr><td colspan=2> 
+<img src="./000.images/IMG_7601-compressed.jpeg" alt="image"/>
+    </td><td colspan=2> 
 <img src="./000.images/IMG_7614-compressed.jpeg" alt="image"/>
     </td>
 </tr>
