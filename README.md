@@ -14,7 +14,9 @@ Places
 <img src="./000.images/IMG_7352-compressed.jpeg" alt="image"/>
 </td><td>
 <img src="./000.images/IMG_7354-compressed.jpeg" alt="image"/>
-</td><td>
+</td>
+</tr><tr>
+<td>
 <img src="./000.images/IMG_7603-compressed.jpeg" alt="image"/>
 </td><td>
 <img src="./000.images/IMG_7604-compressed.jpeg" alt="image"/>
@@ -22,11 +24,9 @@ Places
 <img src="./000.images/IMG_7605-compressed.jpeg" alt="image"/>
 </td><td>
 <img src="./000.images/IMG_7606-compressed.jpeg" alt="image"/>
-    </td>
- </td><td>
+    </td><tr><td>
 <img src="./000.images/IMG_7597-compressed.jpeg" alt="image"/>
-    </td>
-</tr><tr>
+    </td></tr><tr>
     <td>
 <img src="./000.images/IMG_7614-compressed.jpeg" alt="image"/>
     </td>
